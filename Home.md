@@ -22,6 +22,14 @@ Veerkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoeh
 
 ![Operaattorinlinkkiverkot](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/OperaattorinLinkkiVerkot.png)
 
+# Yhteydet ja portit
+Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneenIP-osoitteen lisäksi sovelluksen  käyttämä porttinumero. Yhdessä ne muodostavat ns. socetin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.
+
+![UDP-yhteys](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/UDPyhteys.png)
+
+UDp-protokollaa (User Datagram Protocol) käytettäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta.
+Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukaan palvelimelle menee tieto asiakkaan käyttämäsät IP-osoitteesta ja porttinumerosta. UDP on ns. Yhteydetön protokolla, jossa paketit lähetetään siitä erikseen sopimatta. Pakettien perillemenoa ei myöskään tarkisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (send and )pray protocol). Käytetään lähinna pikkusovellusten kanssa. Esim DNS-palvelu perustuu UDP-protokollaan. Siinä palvelimet käyttävät porttia 53. porttoja on kaiken kaikkiaan 65535 kpl.
+
 ## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytettän organisaatioiden sisäisissä verkoissa. Kun liikenne mnenee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
