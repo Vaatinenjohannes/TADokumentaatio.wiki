@@ -74,8 +74,6 @@ Frame 3: 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface 
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:tcp]
-    [Coloring Rule Name: TCP SYN/FIN]
-    [Coloring Rule String: tcp.flags & 0x02 || tcp.flags.fin == 1]
 Ethernet II, Src: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2), Dst: VMware_f2:a2:a3 (00:50:56:f2:a2:a3)
     Destination: VMware_f2:a2:a3 (00:50:56:f2:a2:a3)
     Source: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2)
@@ -84,3 +82,8 @@ Ethernet II, Src: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2), Dst: VMware_f2:a2:a3 (00:
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
 ```
+
+## IP-datagrammi
+IP-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/IPv4#Header)
+Yksinkertaistettuna rakenne on seuraava:
+![IP-datagrammi](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
