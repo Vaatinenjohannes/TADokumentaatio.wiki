@@ -30,6 +30,8 @@ Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneenIP-oso
 UDP-protokollaa (User Datagram Protocol) käytettäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta.
 Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukaan palvelimelle menee tieto asiakkaan käyttämäsät IP-osoitteesta ja porttinumerosta. UDP on ns. Yhteydetön protokolla, jossa paketit lähetetään siitä erikseen sopimatta. Pakettien perillemenoa ei myöskään tarkisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (send and )pray protocol). Käytetään lähinna pikkusovellusten kanssa. Esim DNS-palvelu perustuu UDP-protokollaan. Siinä palvelimet käyttävät porttia 53. porttoja on kaiken kaikkiaan 65535 kpl.
 
+Jos tarvitaan luotettavaa yhteyttä, käytetään TCP-protokollaa (Transmission Control Protocol). Siinä spcket muodostetaan samalla tavalla. Yhteyttä ei kuitenkaan voi avata, ennen kuin sen muodostamisesta on sovittu. Yhteyden aikana laitteet ilmoittavat toisilleen kuinka paljon dataa ne kullonkin suostuvat ottamaan vastaan ja kuittaavat saamansa paketit määrävälein. Monimutkainen ja hitaampi, mutta luotettava. käytetään suuremmissa palveluissa, esim. Web-palvelut HTTP ja HTTPS käyttävät TCP-protokollaa.
+
 ## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytettän organisaatioiden sisäisissä verkoissa. Kun liikenne mnenee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
@@ -41,3 +43,5 @@ Intranet-osoitteita käytettän organisaatioiden sisäisissä verkoissa. Kun lii
 |---|---|---|---|---|---|
 192.168.196.100 | 5237 | 123.77.1.10 | 80 | 86.80.124.2 | 9000
 192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.80.124.2 | 9001
+
+> :warning: Kaiki sevellukset eivät käytä porttinumeroita lainkaan. Esimerkiksi PING käyttää ICMP-protokollaa (Internet Control Managemet Protocol). Koska ICMP:ssa ei ole porttinumeroita useampi kone ei voi pingata samaa internetosoitetta.
