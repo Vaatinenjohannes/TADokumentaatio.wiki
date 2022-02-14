@@ -52,3 +52,8 @@ Lähiverkossa dataa siirretään ethernet-kehyksinä. Niiden sisällä kulkevat 
 
 ![Kapselointi](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/Kapselointi.png)
 
+## Ethernet-kehys
+Kehyksen ensimmäinen tieto on tahdistukuvio, josta verkkokortti tietää, että se lukee kehystä alusta asti. Sen jälkeen tulevat vastaanottavan ja lähettävän koneen MAC-osoitteet (Media Access Control). Niiden jälkeen tulee 2 kenttää SSAP (Source Service Access Point) ja DSAP (Destination Service Access Point) joissa oleva numero koodi kertoo, mitä pakettia ethernet-kehys kantaa  sisällään. Viimeisenä tietona kehyksessä on varmistussumma. Siitä käytetään kahta lyhennettä FCS (Frame Check Sequence) tai CRC (Cyclical Redundancy Check). Lähetettävä verkkokortti laskee ja lisää kehyksen loppuun. Vastaanottava verkkokortti laskee sen myös ja vertaa sitä kehyksen mukana tulleeseen. Jos luku on sama, oletetaan etteivät tiedot ole muuttuneet matkalla.
+
+![Ethernetkehys](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/Ethernetkehys.png)
+
