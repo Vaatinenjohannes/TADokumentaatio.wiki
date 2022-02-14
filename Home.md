@@ -57,3 +57,30 @@ Kehyksen ensimmäinen tieto on tahdistukuvio, josta verkkokortti tietää, että
 
 ![Ethernetkehys](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/Ethernetkehys.png)
 
+Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireShark):
+```
+Frame 3: 66 bytes on wire (528 bits), 66 bytes captured (528 bits) on interface \Device\NPF_{BF491846-201B-4E29-AEFD-6D46F72FCF8E}, id 0
+    Interface id: 0 (\Device\NPF_{BF491846-201B-4E29-AEFD-6D46F72FCF8E})
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Feb 14, 2022 13:15:08.402340000 FLE Standard Time
+    [Time shift for this packet: 0.000000000 seconds]
+    Epoch Time: 1644837308.402340000 seconds
+    [Time delta from previous captured frame: 0.025242000 seconds]
+    [Time delta from previous displayed frame: 0.025242000 seconds]
+    [Time since reference or first frame: 0.048899000 seconds]
+    Frame Number: 3
+    Frame Length: 66 bytes (528 bits)
+    Capture Length: 66 bytes (528 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp]
+    [Coloring Rule Name: TCP SYN/FIN]
+    [Coloring Rule String: tcp.flags & 0x02 || tcp.flags.fin == 1]
+Ethernet II, Src: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2), Dst: VMware_f2:a2:a3 (00:50:56:f2:a2:a3)
+    Destination: VMware_f2:a2:a3 (00:50:56:f2:a2:a3)
+    Source: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2)
+        Address: VMware_a7:e1:c2 (00:0c:29:a7:e1:c2)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+```
