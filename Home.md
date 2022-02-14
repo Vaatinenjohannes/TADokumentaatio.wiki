@@ -12,6 +12,14 @@ C | n. 250 | 192.168.0.0 - 192.168.255.255 | 255.255.255.0 (/24)
 
 Intranet-osoitteesta tulevaa tai niihin menvää liikeb´nnetä ei saa välittää internetissä. Operaattorien runkoreitittimien on hylättävä kaikki paketit, joissa on lähettäjänä tai vastaanottajan jokin em. intranet-osoite.
 
+## Verkkopeitteet
+IP-osoitteessa on aina kaksi osaa: verkko-osa (network) ja koneosa (host). Nykyisin luokkajakoa ei enää käytetä, vaan verkko-ja koneosien raja kerrotaan verkkopeitteen (maskin) avulla. Käytössä on 2 tapaa.
+
+## Luokattomat osoitteet
+IPv4-osoitteessa on kaiken kaikkiaan 32 bittiä. Maski kertoo, kuinka monta niistä kuuluu verkon osoitteeseen. Esim. 192.168.196.100/24 merkintä kertoo, että osoitteen alusta 24 bittiä on verkkoa ja viimeiset 32 -24 = 8 bittiä kuuluvat koneosaan.
+
+Veerkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehdot 1 - 30 bitin välillä ovat mahdollisia. Pienimpään mahdolliseen verkkoon tarvitaaan kaksi laitetta, jolloin osoitteita on 4: verkonosoite, 1. kone, 2. kone ja verkon levitysosoite (broadcast)
+
 ## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytettän organisaatioiden sisäisissä verkoissa. Kun liikenne mnenee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
