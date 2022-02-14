@@ -51,3 +51,4 @@ Intranet-osoitteita käytettän organisaatioiden sisäisissä verkoissa. Kun lii
 Lähiverkossa dataa siirretään ethernet-kehyksinä. Niiden sisällä kulkevat korkeamman tason protokollat. Sisäkkäisten pakettirakenteiden käyttämistä kutsutaan kapseloinniksi (Encapsulation). Kullekkin kapselille on käyttöjärjestelmässä oma komponentti. Rakennetta voidaan kuvata myös erilaisten kerrosmallien avulla. Niistä tunnetuin on ISO:n OSI-malli.
 
 ![Kapselointi](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/Kapselointi.png)
+
