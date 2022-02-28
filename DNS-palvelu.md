@@ -9,3 +9,9 @@ DNS-palvelu toimi kolmen eri tekniikan sekamuotona.
 ### Iteratiivinen kysely
 
 ![Iteratiivinen nimikysely](https://github.com/Vaatinenjohannes/TADokumentaatio/blob/main/docs/pictures/Interatiivinenkysely.png)
+
+1. -7. kysytään kohteen IP-osoitetta nimen perusteella: `www.ibm.com. mikä on IP-osoite?`
+2. Kysy juuresta. palautetaan juuripalvelinten IP-osoitteet (tallennettu palvelimen `root hint` -asetukseen)
+4. kysy .com-päätteistä vastaavilta nimipalvelimelta, palautetaan niiden IP-osoitelista
+6. Kysy .ibm:n nimipalvelimilta, palautetaan lista ibm:n julkisista nimipalvelimista
+8. Lopullinen vastaus: www.ibm.com + lista sen käyttämistä IP-osoitteista 
