@@ -7,4 +7,6 @@ Nykyisissä TCP/IP-verkoissa työasemat saavat asetuksensa DHCP-palvelimelta.
 
 **DHCP Discovery**-viesti lähetetään verkon kaikille koneille, koska DHCP-asiakkaan asetuksissa ei ole tietoa DHCP-palvelimen osoitteista (MAC- tai IP-osoite). Kaikkien koneiden MAC-osoite on `FF-FF-FF-FF-FF-FF` ja IP-osoitteena on 255.255.255.255. Tälläisesta sanomasta käytetään termiä yleislevitysviesti (broadcast). Niitä voi käyttää vain omassa lähiverkossa. Viestin tarkoituksena on saada vastaus DHCP-palvelimena toimivalta koneelta.
 
-Palvelin vastaa
+Palvelin vastaa **DHCP offer**-viestillä, jonka sisältönä on tajous koneelle sopivista IP-asetuksita. Asiakas ei kuitenkaan saa vielä ottaa asetuksia käyttöön. Tarjouksessa on mukana asetusten käyttöaika (lease time).
+
+Saatuaan tarjouksen DHCP-asiakas pyytää saada ottaa tarjouksen mukaiset asetukset käyttöön **DHCP Request**-viestillä. Palvelin vastaa tähän **DHCP Acknowledgement**-viestillä, jolloin asetukset ovat lopulta käytettävissä. Palvelin voi myös estää niiden käytön lähettämällä **DHCP Not Acknowledged**-viestin.
